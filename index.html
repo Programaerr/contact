@@ -62,13 +62,14 @@
             gap: 15px;
         }
 
+        /* التصميم العام للأزرار السوداء */
         .link-card {
             display: block;
             background: var(--primary-black);
             color: var(--bg-color);
             text-decoration: none;
             padding: 18px;
-            border-radius: 0; /* زوايا حادة للفخامة الكلاسيكية */
+            border-radius: 0; 
             font-weight: bold;
             font-size: 1.1em;
             letter-spacing: 2px;
@@ -77,12 +78,22 @@
             text-transform: uppercase;
         }
 
-        /* تأثيرات التفاعل عند اللمس أو التمرير */
-        .link-card:hover {
+        /* التصميم المخصص لرابط الموقع الرسمي (أوف وايت مع إطار أسود) */
+        .link-card.official-site {
             background: var(--bg-color);
             color: var(--primary-black);
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 1px solid var(--primary-black);
+        }
+
+        /* تأثيرات التفاعل عند اللمس أو التمرير */
+        .link-card:hover {
+            opacity: 0.8;
+            transform: translateY(-2px);
+        }
+
+        .link-card.official-site:hover {
+            background: var(--primary-black);
+            color: var(--bg-color);
         }
 
         .footer {
@@ -119,7 +130,7 @@
             <a href="https://www.tiktok.com/@vantor.iq?_r=1&_t=ZS-94Nek7pumY8q" class="link-card" target="_blank" rel="noopener noreferrer">TikTok</a>
             <a href="https://www.instagram.com/VANTOR.iq" class="link-card" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://wa.me/964XXXXXXXXXX" class="link-card" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            <a href="https://vantoriq.com/">الموقع الرسمي</a>
+            <a href="https://vantoriq.com/" class="link-card official-site">الموقع الرسمي</a>
         </div>
 
         <div class="footer">
