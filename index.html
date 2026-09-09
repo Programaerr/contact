@@ -26,7 +26,7 @@
         }
 
         .container {
-            background-color: var(--bg-color);
+            background-color: transparent;
             text-align: center;
             width: 100%;
             max-width: 450px;
@@ -50,7 +50,7 @@
         .subtitle {
             font-family: 'Great Vibes', cursive;
             font-size: 1.8em;
-            color: var(--primary-black);
+            font-color: var(--primary-black);
             margin-top: -5px;
             font-weight: 400;
         }
@@ -62,10 +62,10 @@
             gap: 15px;
         }
 
-        /* التصميم العام للأزرار السوداء */
+        /* التصميم العام للأزرار السوداء مع الشفافية المصقولة وتأثير Glassmorphism */
         .link-card {
             display: block;
-            background: var(--primary-black);
+            background: rgba(0, 0, 0, 0.85);
             color: var(--bg-color);
             text-decoration: none;
             padding: 18px;
@@ -74,20 +74,23 @@
             font-size: 1.1em;
             letter-spacing: 2px;
             transition: all 0.3s ease;
-            border: 1px solid var(--primary-black);
+            border: 1px solid rgba(0, 0, 0, 0.9);
             text-transform: uppercase;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
         }
 
-        /* التصميم المخصص لرابط الموقع الرسمي (أوف وايت مع إطار أسود) */
+        /* التصميم المخصص لرابط الموقع الرسمي (شفافية فاتحة مع إطار أسود) */
         .link-card.official-site {
-            background: var(--bg-color);
+            background: rgba(255, 255, 253, 0.6);
             color: var(--primary-black);
             border: 1px solid var(--primary-black);
         }
 
         /* تأثيرات التفاعل عند اللمس أو التمرير */
         .link-card:hover {
-            opacity: 0.8;
+            opacity: 1;
+            background: rgba(0, 0, 0, 1);
             transform: translateY(-2px);
         }
 
@@ -127,9 +130,8 @@
         </div>
         
         <div class="links-container">
-            <a href="https://www.tiktok.com/@vantor.iq?_r=1&_t=ZS-99aPJTqS3vj"class="link-card" target="_blank" rel="noopener noreferrer">Tiktok</a>
-<a
- href="https://www.instagram.com/VANTOR.iq" class="link-card" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.tiktok.com/@vantor.iq?_r=1&_t=ZS-99aPJTqS3vj" class="link-card" target="_blank" rel="noopener noreferrer">Tiktok</a>
+            <a href="https://www.instagram.com/VANTOR.iq" class="link-card" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://wa.me/9647738461115" class="link-card" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             <a href="https://vantoriq.com/" class="link-card official-site">الموقع الرسمي</a>
         </div>
